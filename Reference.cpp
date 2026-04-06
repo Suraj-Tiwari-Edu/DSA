@@ -1,7 +1,7 @@
 #include<iostream>
 using namespace std;
 
-//References are used to give nick names to variables or alias to variables 
+//References are used to give nick names to variables or alias to variables.
 //References do not create new storage (imp)
 //single reference can not be assigned to multiple variable, it is only one for one
 //but there can be multiple references for a variable.
